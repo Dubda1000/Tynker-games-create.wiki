@@ -1,1 +1,1 @@
-Welcome to the Tynker-games-create wiki![Discord](https://discord.gg/29y77K)
+Welcome to the Tynker-games-create wiki! [Discord](https://discord.gg/29y77K)
